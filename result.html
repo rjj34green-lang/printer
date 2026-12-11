@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>| PrintAssist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="result-page">
+  <div class="announcement"><span class="pulse"></span><span class="announcement-copy"></span></div>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">▣</span><span>PrintAssist<span class="brand-dot">.</span><small>PRINTER SUPPORT CENTER</small></span></a><span class="nav-pill"><span class="status-dot"></span>Print Assist</span></header>
+  <main class="result-main">
+    <div class="result-shell">
+      <div class="simulation-tag"><span>!</span>4 Issues Found With Printer</div>
+      <div class="alert-icon">!</div>
+      <div class="eyebrow">RESULTS</div>
+      <h1>Major hacking issue and identity theft problems <span>found.</span></h1>
+      <p class="result-subtitle"></p>
+      <div class="important-box"><div class="important-check">✓</div><div><strong>Important: Ip Address Compromised 7 hackers Found</strong><p>This website scan your computer & detected malware, identity theft, contact support & Report To FBI The warning above is important and appears for cybersecurity-awarenes.</p></div></div>
+      <div class="scenario-details" id="scenario-details"></div>
+      <div class="lesson-box"><strong>How to stay safe</strong><ul><li>Take Help From Your Printer Support Representative</li><li>Do not install any unknown softwared into your devices</li><li>Never share passwords, verification codes, or payment details.</li><li>Contact government authorities to report this identity theft quickly (FBI/FTC)</li></ul></div>
+      <a class="primary-btn return-btn" href="index.html">Return to printer Scan<span>→</span></a>
+      <p class="result-footnote"></p>
+    </div>
+  </main>
+  <footer><a class="footer-brand" href="index.html">PrintAssist<span>.</span></a><span>printer-support· 2026</span><a href="index.html">Home</a></footer>
+  <script>
+    const p = new URLSearchParams(location.search);
+    const model = p.get('model');
+    const action = p.get('action');
+    const target = document.getElementById('scenario-details');
+    if (model || action) {
+      const parts = [];
+      if (model) parts.push('Printer entered: ' + model);
+      if (action) parts.push('Selected demo: ' + action);
+      target.textContent = parts.join('  •  ');
+    }
+  </script>
+</body>
+</html>

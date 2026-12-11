@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A printer setup and driver-update educational simulation.">
+  <title>PrintAssist | Printer Setup Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span><span class="announcement-copy"></span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="PrintAssist home">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 10V4h14v6M8 23H5a2 2 0 0 1-2-2v-8a3 3 0 0 1 3-3h20a3 3 0 0 1 3 3v8a2 2 0 0 1-2 2h-3M9 19h14v9H9z"/><path d="M23 14h.01"/></svg></span>
+      <span>PrintAssist<span class="brand-dot">.</span><small>PRINTER SUPPORT CENTER</small></span>
+    </a>
+    <nav><a href="#how-it-works">How it works</a><a href="#support">Support</a><span class="nav-pill"><span class="status-dot"></span>Printer Help</span></nav>
+    <button class="mobile-menu" aria-label="Menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="kicker"><span class="kicker-line"></span> SIMPLE. CLEAR. CONNECTED.</div>
+        <h1>Your printer.<br><span>Ready when you are.</span></h1>
+        <p class="hero-text">Find your printer and explore the steps involved in setup, driver updates, and getting connected.</p>
+        <div class="trust-row"><span class="trust-icon">✓</span><span>Guided educational walkthrough</span><span class="trust-divider"></span><span class="trust-icon">✓</span><span>Works with any printer model name</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a printer">
+        <div class="art-glow"></div>
+        <div class="art-card"><span class="art-label">PRINT STATUS</span><span class="art-ready"><i></i> READY TO EXPLORE</span>
+          <svg class="printer-art" viewBox="0 0 420 300" role="img" aria-label="Stylized printer illustration">
+            <defs><linearGradient id="body" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dce6f4"/></linearGradient><linearGradient id="top" x1="0" x2="1"><stop stop-color="#eaf1fb"/><stop offset="1" stop-color="#c9d8ed"/></linearGradient></defs>
+            <ellipse cx="210" cy="270" rx="150" ry="17" fill="#aabbd3" opacity=".28"/>
+            <path d="M117 34h186v92H117z" fill="#fff" stroke="#b9c9df" stroke-width="3" rx="8"/>
+            <path d="M128 44h164v68H128z" fill="#edf3fb"/>
+            <path d="M87 108h246a25 25 0 0 1 25 25v90a18 18 0 0 1-18 18H80a18 18 0 0 1-18-18v-90a25 25 0 0 1 25-25z" fill="url(#body)" stroke="#aebfd5" stroke-width="3"/>
+            <path d="M78 147h264v74H78z" fill="#dce6f3"/>
+            <path d="M103 164h214v57H103z" fill="#fff" stroke="#c4d1e2" stroke-width="2"/>
+            <path d="M128 177h164M128 188h140M128 199h151" stroke="#d5dfec" stroke-width="3" stroke-linecap="round"/>
+            <rect x="274" y="126" width="36" height="9" rx="4.5" fill="#9aacc5"/>
+            <circle cx="290" cy="130" r="3" fill="#fff"/>
+            <path d="M148 232v18h124v-18" fill="#c6d4e6" stroke="#aebfd5" stroke-width="2"/>
+            <path d="M155 250h110v14H155z" fill="#f8fbff" stroke="#b9c9df" stroke-width="2"/>
+            <circle cx="319" cy="139" r="5" fill="#36ad80"/>
+          </svg>
+          <div class="art-bottom"><span>DEVICE DISCOVERY</span><strong>Start with your model</strong><span class="art-arrow">↗</span></div>
+        </div>
+        <div class="floating-chip chip-one">✦ Easy setup</div><div class="floating-chip chip-two">⌁ Driver guidance</div>
+      </div>
+    </section>
+
+    <section class="finder-section" id="support">
+      <div class="section-heading"><div><div class="eyebrow">GET STARTED</div><h2>Let’s find your printer</h2></div><p>Enter the printer brand or model below to begin the interactive.</p></div>
+      <div class="finder-card">
+        <div class="finder-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M6 18H4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/><path d="M17 11h.01"/></svg></div>
+        <div class="finder-main">
+          <label for="model">Printer name or model</label>
+          <div class="input-wrap"><span class="search-icon">⌕</span><input id="model" name="model" type="text" placeholder="e.g. HP OfficeJet Pro 9015e" maxlength="100" required><button id="continue" type="button" class="primary-btn">Continue <span>→</span></button></div>
+          <div class="input-meta"><span>Examples: HP, Canon, Epson, Brother, Xerox</span><span>⌕ Model lookup </span></div>
+          <p class="form-error" id="error" role="alert"></p>
+        </div>
+      </div>
+      <div class="quick-actions">
+        <button type="button" class="action-card" data-action="Driver update"><span class="action-icon blue">↻</span><span><strong>Check for driver updates</strong><small>Explore the driver update flow</small></span><b>→</b></button>
+        <button type="button" class="action-card" data-action="Printer setup"><span class="action-icon violet">⌘</span><span><strong>Set up my printer</strong><small>Explore the setup walkthrough</small></span><b>→</b></button>
+      </div>
+      <p class="-note"><span></span> <strong></strong></p>
+    </section>
+
+    <section class="steps" id="how-it-works">
+      <div class="eyebrow">A CLEARER WAY TO LEARN</div><h2>What happens in this?</h2>
+      <div class="step-grid">
+        <article><span class="step-num">01</span><div class="step-icon">⌕</div><h3>Identify your printer</h3><p>Enter a manufacturer name or model number to personalize the walkthrough.</p></article>
+        <article><span class="step-num">02</span><div class="step-icon">↻</div><h3>Choose an action</h3><p>Explore a simulated driver update or printer setup experience.</p></article>
+        <article><span class="step-num">03</span><div class="step-icon">◎</div><h3>Review the lesson</h3><p>See an example of a misleading security warning and learn how to recognize it.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="#">PrintAssist<span>.</span></a><span>Printer Help - Get Your Printer Running Now · 2026</span><a href="#support">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
